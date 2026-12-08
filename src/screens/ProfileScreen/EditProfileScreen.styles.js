@@ -1,0 +1,8 @@
+import {StyleSheet} from 'react-native';
+import {colors} from '../../components/theme/colors';
+
+export default StyleSheet.create({
+  screen: {flex: 1, backgroundColor: '#FAF9FF'}, content: {padding: 24, paddingBottom: 42},
+  header: {flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between'}, iconButton: {width: 44, height: 44, alignItems: 'center', justifyContent: 'center'}, title: {fontSize: 21, fontWeight: '800', color: colors.textDark},
+  helper: {marginTop: 14, color: colors.textMuted, lineHeight: 21}, label: {marginTop: 18, marginBottom: 7, fontSize: 14, fontWeight: '800', color: colors.textDark}, input: {height: 50, paddingHorizontal: 14, borderRadius: 14, borderWidth: 1, borderColor: colors.cardBorder, backgroundColor: colors.white, color: colors.textDark, fontSize: 15}, readOnly: {color: colors.textMuted, backgroundColor: '#F1EFF8'}, choices: {flexDirection: 'row', flexWrap: 'wrap', gap: 8}, choice: {paddingHorizontal: 13, minHeight: 38, borderRadius: 19, borderWidth: 1, borderColor: colors.cardBorder, backgroundColor: colors.white, alignItems: 'center', justifyContent: 'center'}, choiceSelected: {backgroundColor: colors.primaryLight, borderColor: colors.primary}, choiceText: {fontSize: 13, color: colors.textMuted, textTransform: 'capitalize'}, choiceTextSelected: {color: colors.primary, fontWeight: '800'}, actions: {marginTop: 28, flexDirection: 'row', alignItems: 'center', gap: 10}, cancel: {height: 58, paddingHorizontal: 18, borderRadius: 29, borderWidth: 1, borderColor: colors.cardBorder, justifyContent: 'center'}, cancelText: {fontWeight: '800', color: colors.textDark}, saveWrap: {flex: 1},
+});
